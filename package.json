@@ -67,7 +67,7 @@
 	"homepage": "https://apify.com/novi/fast-tiktok-api?fpr=7hce1m",
 	"repository": {
 		"type": "git",
-		"url": "https://github.com/novii-dev/n8n-node-fast-tiktok-api.git"
+		"url": "git+https://github.com/novii-dev/n8n-node-fast-tiktok-api.git"
 	},
 	"bugs": {
 		"url": "https://apify.com/novi/fast-tiktok-api/issues"
