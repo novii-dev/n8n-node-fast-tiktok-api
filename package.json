@@ -1,6 +1,6 @@
 {
 	"name": "n8n-nodes-fast-tiktok-api",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"description": "Fastest TikTok API for Trend, Hashtag, Search, Music, User, Comment. Real-time, authentic data. No pre-built databases. Provides no-watermark video download links.",
 	"keywords": [
 		"n8n-community-node-package",
